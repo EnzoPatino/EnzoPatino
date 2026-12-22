@@ -1,88 +1,68 @@
-# Enzo Lautaro Patiño
-### Desarrollador Web · Linux · Open Source
-
-Construyo aplicaciones web reales: desde la interfaz hasta la base de datos, la arquitectura y el despliegue. Creador de **DistroVantix**, una plataforma diseñada para guiar a nuevos usuarios en el ecosistema Linux con soluciones prácticas y documentación clara.
-
-> *"Me enfoco en desarrollar software que resuelve problemas concretos, bien documentado y optimizado para correr en entornos Linux."*
-
----
-
-##  Tech Stack
-
-<p align="left">
-  <strong>Lenguajes & Sistemas:</strong><br>
-  <img src="https://skillicons.dev/icons?i=linux,cpp,php,js,html,css" alt="Languages & Systems" /><br><br>
-  <strong>Bases de Datos & Cloud:</strong><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase" alt="Databases & Cloud" /><br><br>
-  <strong>Herramientas & Infraestructura:</strong><br>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel" alt="Tools & Infra" />
+<p align="center">
+  <img src="assets/header.svg" alt="Enzo Lautaro Patiño. Desarrollo web, Linux y open source" width="100%">
 </p>
 
----
+Hago aplicaciones web de punta a punta y herramientas para el escritorio Linux. Lo más reciente es **Elaren**, una shell para Wayland que funciona en KDE Plasma 6 y en Hyprland.
 
-##  Proyectos Destacados
+## Proyectos destacados
 
-### [DistroVantix](https://github.com/EnzoPatino/DistroVantix) · [![Vercel](https://img.shields.io/badge/Deploy-Vercel-success?style=flat-square&logo=vercel)](https://distro-vantix.vercel.app/)
+### [Elaren](https://github.com/EnzoPatino/elaren-shell)
 
-> Plataforma web que ayuda a usuarios nuevos a elegir su distribución Linux según su perfil: gaming, desarrollo, ciberseguridad, personalización y más.
+<a href="https://github.com/EnzoPatino/elaren-shell">
+  <img src="https://raw.githubusercontent.com/EnzoPatino/elaren-shell/main/media/elaren-hyprland.jpg" alt="Elaren en Hyprland: barra con isla desplegada, widgets de reloj y música, y visualizador de audio" width="100%">
+</a>
 
-Rompe la barrera de entrada al ecosistema Linux. Incluye documentación clara, páginas dedicadas por distribución (CachyOS, Bazzite, Kali, Arch, Ubuntu) y un foro comunitario integrado.
+Shell de escritorio con barra, isla desplegable, lanzador, dock, widgets, visualizador de audio y pantalla de bloqueo. Puede tomar los colores del fondo de pantalla y tiene un modo gaming que apaga lo que gasta GPU mientras jugás.
 
-**Aspectos técnicos & construcción:**
-- **Autenticación y Roles:** Gestión de usuarios y permisos con Supabase Auth.
-- **Base de Datos & Seguridad:** Foro comunitario persistente en PostgreSQL con políticas **RLS (Row Level Security)** para aislamiento de datos.
-- **UI/UX:** Layout responsive construido en CSS3 nativo, sin frameworks externos.
-- **CI/CD:** Despliegue continuo en Vercel integrado al flujo de trabajo de Git.
-- **Documentación:** Requisitos de usuario, definición de roles y modelo Entidad-Relación (ER).
+`QML` `Quickshell` `Python` `Bash` · [Ver videos e instalación](https://github.com/EnzoPatino/elaren-shell#readme)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,supabase,postgres,vercel" alt="DistroVantix Tech Stack" />
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [RunLearn](https://github.com/EnzoPatino/RunLearn)
+
+<a href="https://run-learn.vercel.app"><img src="assets/runlearn.png" alt="Portada de RunLearn: Aprendé backend hackeándolo funcionar" width="100%"></a>
+
+Aula interactiva con 29 clases para entender backend, seguridad y DevOps ejecutando cada paso: seguís una petición HTTP, probás una inyección SQL en un entorno controlado o provocás un fallo de caché.
+
+`Astro` `React` `Node.js` `PostgreSQL` `Redis`
+
+**[Probar RunLearn](https://run-learn.vercel.app)**
+
+</td>
+<td width="50%" valign="top">
+
+### [Pac-Man TUI](https://github.com/EnzoPatino/pacman-tui)
+
+<a href="https://github.com/EnzoPatino/pacman-tui"><img src="https://raw.githubusercontent.com/EnzoPatino/pacman-tui/main/assets/pacman-tui.png" alt="Pac-Man TUI en una terminal, con laberinto azul y fantasmas" width="100%"></a>
+
+Un Pac-Man que se juega solo en la terminal, con laberintos procedurales y fantasmas con distintos comportamientos.
+
+`Go` `tcell`
+
+</td>
+</tr>
+</table>
+
+## En equipo
+
+| Proyecto | Qué es | En qué trabajé |
+|:--|:--|:--|
+| **[Luminaria](https://github.com/EnzoPatino/Luminaria-)** · [demo](https://enzopatino.github.io/Luminaria-/) | Monitoreo de tableros de alumbrado público de Neuquén, con sensores LoRaWAN y alertas de fallas. `JavaScript` `Node.js` `PostgreSQL` `MQTT` `Docker` | Panel web y diseño móvil, mapa, alertas y persistencia de datos |
+| **[Sonora](https://github.com/Alejopek/Sonora)** | Reproductor de música web con letras sincronizadas, playlists y recomendaciones. `React` `TypeScript` `FastAPI` `PostgreSQL` | Interfaz, reproductor, letras sincronizadas y playlists |
+| **[D10S Cup](https://github.com/EnzoPatino/D1os-Cup)** | Sitio de torneos de fútbol con partidos, resultados y tienda. `JavaScript` `Supabase` | Desarrollo web junto a tres compañeros |
+
+## También hice
+
+- **[DistroVantix](https://github.com/EnzoPatino/DistroVantix)**: guía para elegir tu primera distribución Linux según el uso que le vas a dar, con foro propio sobre Supabase.
+- **[Control Z](https://github.com/EnzoPatino/Los-Control-Z)**: sitio educativo sobre calidad de software, ciclo de vida y metodologías ágiles.
+- **[AutoNova](https://github.com/EnzoPatino/Proyecto_Final_Taller)**: catálogo de vehículos con panel de administración en PHP, hecho de a dos.
+
+## Con qué trabajo
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,astro,html,css" alt="JavaScript, TypeScript, React, Astro, HTML y CSS" height="44"><br><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,python,go,php" alt="Node.js, Express, FastAPI, Python, Go y PHP" height="44"><br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,redis,docker,linux,bash,qt,git" alt="PostgreSQL, Supabase, Redis, Docker, Linux, Bash, Qt y Git" height="44">
 </p>
-
----
-
-###  [AutoNova](https://github.com/EnzoPatino/Proyecto_Final_Taller)
-
-> Catálogo web de vehículos con panel de administración CRUD completo.
-
-Sitio con fichas individuales por marca y modelo (Audi, Ferrari, Ford, Mercedes-Benz, Chevrolet) y un panel administrativo para gestionar catálogo, precios y especificaciones en tiempo real.
-
-**Aspectos técnicos & construcción:**
-- **Backend & Database:** Sistema CRUD desarrollado en PHP nativo conectado a MySQL con consultas preparadas.
-- **Frontend & Admin Panel:** Interfaz de administración responsiva estructurada con Bootstrap y fichas de producto con CSS personalizado.
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,php,mysql,bootstrap" alt="AutoNova Tech Stack" />
-</p>
-
----
-
-###  [D1OS Cup](https://github.com/EnzoPatino/D1os-Cup.git)
-
-> Tienda web interactiva para un torneo de fútbol: entradas, indumentaria y accesorios.
-
-Single Page Application (SPA) orientada a e-commerce con navegación lateral, carrito de compras funcional en cliente, filtros por categoría y assets propios.
-
-**Aspectos técnicos & construcción:**
-- **Lógica de Estado:** Carrito de compras en JavaScript puro (Vanilla JS) con manejo de cantidades, cálculo de subtotales y modificación del DOM en tiempo real.
-- **Componentes UI:** Sidebar, topbar, badges, ventanas modales y notificaciones de estado personalizadas.
-
-`HTML5` `CSS3` `JavaScript` `Lucide Icons`
-
----
-
-##  Enfoque Actual & Infraestructura
-
-Profundizando activamente en la administración de sistemas y despliegue de software:
-
-- **Servidores Linux:** Configuración de `nginx`, gestión de permisos, acceso remoto seguro vía SSH y automatización.
-- **Contenedorización:** Empaquetado de aplicaciones y entornos de desarrollo reproducible con Docker y `docker-compose`.
-- **Seguridad Web:** Implementación de políticas de acceso (RLS), sanitización de entradas y manejo seguro de variables de entorno.
-- **Despliegue & CI/CD:** Flujos de trabajo continuos con Git, GitHub y entornos de producción en Vercel.
-
----
-
-##  Contacto
-
-- **GitHub:** [@EnzoPatino](https://github.com/EnzoPatino)
-- **Proyecto Principal:** [DistroVantix en vivo](https://distro-vantix.vercel.app/)

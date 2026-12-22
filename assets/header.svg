@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-labelledby="t d">
+<title id="t">Enzo Lautaro Patiño</title>
+<desc id="d">Desarrollo web, Linux y open source. Un Pac-Man recorre un pasillo de puntos seguido por dos fantasmas.</desc>
+<defs>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#55D6BE"/></linearGradient>
+<clipPath id="c"><rect x="24" y="200" width="1152" height="72"/></clipPath>
+</defs>
+<rect width="1200" height="290" rx="18" fill="#15132B"/>
+<text x="60" y="104" fill="#F6F3FF" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-1.500">Enzo Lautaro Patiño</text>
+<text x="62" y="152" fill="url(#a)" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27">Desarrollo web, Linux y open source</text>
+<path d="M24 204H1176M24 268H1176" stroke="#416EF5" stroke-width="3" stroke-linecap="round"/>
+<g clip-path="url(#c)">
+<circle cx="130" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.051" values="1;0"/></circle>
+<circle cx="177" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.091" values="1;0"/></circle>
+<circle cx="223" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.130" values="1;0"/></circle>
+<circle cx="270" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.170" values="1;0"/></circle>
+<circle cx="317" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.209" values="1;0"/></circle>
+<circle cx="363" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.249" values="1;0"/></circle>
+<circle cx="410" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.289" values="1;0"/></circle>
+<circle cx="457" cy="236" r="7" fill="#F4D03F"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.328" values="1;0"/></circle>
+<circle cx="503" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.368" values="1;0"/></circle>
+<circle cx="550" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.408" values="1;0"/></circle>
+<circle cx="597" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.447" values="1;0"/></circle>
+<circle cx="643" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.487" values="1;0"/></circle>
+<circle cx="690" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.526" values="1;0"/></circle>
+<circle cx="737" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.566" values="1;0"/></circle>
+<circle cx="783" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.606" values="1;0"/></circle>
+<circle cx="830" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.645" values="1;0"/></circle>
+<circle cx="877" cy="236" r="7" fill="#F4D03F"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.685" values="1;0"/></circle>
+<circle cx="923" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.725" values="1;0"/></circle>
+<circle cx="970" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.764" values="1;0"/></circle>
+<circle cx="1017" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.804" values="1;0"/></circle>
+<circle cx="1063" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.843" values="1;0"/></circle>
+<circle cx="1110" cy="236" r="3" fill="#C9C6DE"><animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.883" values="1;0"/></circle>
+<g transform="translate(18 236)"><animateTransform attributeName="transform" type="translate" dur="9.0s" repeatCount="indefinite" keyTimes="0;0.9;1" values="18 236;1078 236;1202 236"/><path d="M-15 15V-1a15 15 0 0 1 30 0V15l-5-5-5 5-5-5-5 5-5-5z" fill="#FF5C5C"/><circle cx="-4" cy="-3" r="4" fill="#fff"/><circle cx="7" cy="-3" r="4" fill="#fff"/><circle cx="-2.500" cy="-3" r="2" fill="#15132B"/><circle cx="8.500" cy="-3" r="2" fill="#15132B"/></g>
+<g transform="translate(-26 236)"><animateTransform attributeName="transform" type="translate" dur="9.0s" repeatCount="indefinite" keyTimes="0;0.9;1" values="-26 236;1034 236;1158 236"/><path d="M-15 15V-1a15 15 0 0 1 30 0V15l-5-5-5 5-5-5-5 5-5-5z" fill="#4DD9E8"/><circle cx="-4" cy="-3" r="4" fill="#fff"/><circle cx="7" cy="-3" r="4" fill="#fff"/><circle cx="-2.500" cy="-3" r="2" fill="#15132B"/><circle cx="8.500" cy="-3" r="2" fill="#15132B"/></g>
+<g transform="translate(70 236)"><animateTransform attributeName="transform" type="translate" dur="9.0s" repeatCount="indefinite" keyTimes="0;0.9;1" values="70 236;1130 236;1254 236"/><path d="M0 0L14.700 -9.900A17.700 17.700 0 1 0 14.700 9.900Z" fill="#F4D03F"><animate attributeName="d" dur="0.36s" repeatCount="indefinite" values="M0 0L14.700 -9.900A17.700 17.700 0 1 0 14.700 9.900Z;M0 0L17.690 -0.600A17.700 17.700 0 1 0 17.690 0.600Z;M0 0L14.700 -9.900A17.700 17.700 0 1 0 14.700 9.900Z"/></path></g>
+</g>
+</svg>
